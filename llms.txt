@@ -1,10 +1,10 @@
 # wire-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Zero-copy binary wire codecs: SBE block encoding and FIX 4.4 tag=value, bounds-checked, allocation-free decode, SIMD-assisted scanning. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [wire-kit](https://docs.rs/wire-kit): v?, 
+- [wire-kit](https://docs.rs/wire-kit): v0.1.1, Zero-copy binary wire codecs: SBE block encoding and FIX 4.4 tag=value, bounds-checked, allocation-free decode, SIMD-assisted scanning
 
 ## Docs
 
