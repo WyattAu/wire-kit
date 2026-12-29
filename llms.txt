@@ -1,0 +1,11 @@
+# wire-kit
+
+> <!-- gen-agents-md v1 managed: begin (regenerate with scripts/gen-agents-md.py) --> Generated 2026-12-09 from engineering-standards/estate.yml.
+
+- [CHANGELOG.md](CHANGELOG.md)
+- [COVERAGE-NOTES.md](COVERAGE-NOTES.md)
+- [Cargo.toml](Cargo.toml)
+- [REQUIREMENTS.md](REQUIREMENTS.md)
+- [SECURITY.md](SECURITY.md)
+- [benches](benches/)
+- [src](src/)
